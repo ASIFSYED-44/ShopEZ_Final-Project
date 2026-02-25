@@ -1,0 +1,98 @@
+.Footer {
+    background: linear-gradient(135deg, #3929b4 0%, #2a1f8f 100%);
+    color: aliceblue;
+    padding: 4vh 5vw;
+    margin-top: 3vh;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.footer-body {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3vw;
+    margin-bottom: 3vh;
+}
+
+.footer-column h5 {
+    color: #ffd700;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-column ul {
+    padding: 0;
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin: 0.8rem 0;
+}
+
+.footer-column ul li a,
+.footer-column ul li p {
+    color: rgb(199, 200, 202);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    font-size: 0.95rem;
+    position: relative;
+}
+
+.footer-column ul li p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.footer-column ul li a::before {
+    content: '→';
+    position: absolute;
+    left: -20px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    color: #ffd700;
+}
+
+.footer-column ul li a:hover {
+    color: #ffd700;
+    transform: translateX(8px);
+    font-weight: 500;
+}
+
+.footer-column ul li a:hover::before {
+    opacity: 1;
+    left: -15px;
+}
+
+.footer-bottom {
+    padding-top: 2vh;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 2vh;
+}
+
+.footer-bottom p {
+    text-align: center;
+    color: rgb(193, 196, 198);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 992px) {
+    .footer-body {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4vw;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-body {
+        grid-template-columns: 1fr;
+        gap: 3vh;
+    }
+    
+    .Footer {
+        padding: 3vh 5vw;
+    }
+}

@@ -1,0 +1,265 @@
+.ordersPage{
+    margin-top: 17vh;
+    padding: 2rem 4%;
+    min-height: 83vh;
+    background: #f8f9fa;
+}
+
+.orders-header{
+    margin-bottom: 2rem;
+}
+
+.orders-header h2{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.orders-filter-tabs{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.orders-filter-tabs button{
+    padding: 0.6rem 1.5rem;
+    border: 2px solid #e0e0e0;
+    background: white;
+    border-radius: 25px;
+    font-weight: 600;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.orders-filter-tabs button:hover{
+    border-color: #667eea;
+    color: #667eea;
+}
+
+.orders-filter-tabs button.active{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: transparent;
+}
+
+.orders-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.no-orders{
+    text-align: center;
+    padding: 4rem 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.no-orders-icon{
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+.no-orders h3{
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.no-orders p{
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.order-card{
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.order-card:hover{
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+.order-header-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.order-id{
+    font-weight: 600;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.order-status{
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: capitalize;
+}
+
+.order-status.order-placed{
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.order-status.in-transit{
+    background: #fff3e0;
+    color: #f57c00;
+}
+
+.order-status.delivered{
+    background: #e8f5e9;
+    color: #388e3c;
+}
+
+.order-status.cancelled{
+    background: #ffebee;
+    color: #d32f2f;
+}
+
+.order-content{
+    display: flex;
+    gap: 2rem;
+}
+
+.order-content img{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.order-details{
+    flex: 1;
+}
+
+.order-details h4{
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.order-description{
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.order-info-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.info-item{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.info-label{
+    font-size: 0.85rem;
+    color: #888;
+    font-weight: 500;
+}
+
+.info-value{
+    font-size: 1rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.order-shipping-info{
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.order-shipping-info .info-item{
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+.order-actions{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.order-actions button{
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary{
+    border: 2px solid #667eea;
+    color: #667eea;
+    background: transparent;
+}
+
+.btn-outline-primary:hover{
+    background: #667eea;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .ordersPage{
+        padding: 1rem 3%;
+    }
+    
+    .orders-header h2{
+        font-size: 1.5rem;
+    }
+    
+    .orders-filter-tabs{
+        gap: 0.5rem;
+    }
+    
+    .orders-filter-tabs button{
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .order-content{
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .order-content img{
+        width: 100%;
+        height: 200px;
+    }
+    
+    .order-info-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .order-actions{
+        flex-direction: column;
+    }
+    
+    .order-actions button{
+        width: 100%;
+    }
+}
